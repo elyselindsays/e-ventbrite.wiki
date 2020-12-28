@@ -1,0 +1,1 @@
+[temporary link to database schema](https://dbdesigner.page.link/77vKMPwtFGzqQoiG7)
