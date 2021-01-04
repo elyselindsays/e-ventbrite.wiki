@@ -1,15 +1,21 @@
 ## MVP Feature List
 
-1. Events
+Minimum Viable Product Feature List
 
-2. Registration/Tickets
 
-3. Categories
+***
 
-4. Save/Bookmark Events
+
+### Events
+* Logged in users can browse upcoming events
+
+### Registration/Tickets
+* Logged in users can register for a ticket to an event
+* Logged in users can look through all of their tickets and cancel a reservation
+
+### Like/Bookmark Events
+* Logged in users can "like" events to bookmark that event
 
 ### Stretch Goals
-
-* Google Maps Integration
 
 * Search
